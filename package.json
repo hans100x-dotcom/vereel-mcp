@@ -22,7 +22,8 @@
     "test": "vitest run",
     "sync-spec": "node scripts/sync-spec.mjs",
     "prepare": "npm run build",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "sync-openai-plugin": "node scripts/sync-openai-plugin.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",

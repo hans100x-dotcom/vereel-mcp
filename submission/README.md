@@ -9,9 +9,13 @@ person only has to open the portal, paste, and answer the questions that need a 
 | [`openai.md`](openai.md) | The ChatGPT/Codex plugin package and listing |
 | [`test-cases.md`](test-cases.md) | The five positive and three negative test cases OpenAI requires |
 
-The plugin itself is [`../plugin/`](../plugin/). It is one folder that both directories
-read: `.claude-plugin/plugin.json` and `.mcp.json` for Anthropic, `plugin.json` and
-`mcp.json` for OpenAI, and one set of skills under `skills/` that serves both.
+The plugin lives in two folders. [`../plugin/`](../plugin/) is the Claude plugin:
+`.claude-plugin/plugin.json`, `.mcp.json` and the skills under `skills/`.
+[`../plugin-openai/`](../plugin-openai/) is the OpenAI package: `plugin.json`, `mcp.json`
+and copies of the same skills, icon and LICENSE. They are apart because the Claude
+directory refuses an MCP config with `oauth` from organizations that are not Verified.
+Edit the skills in `plugin/` and run `npm run sync-openai-plugin`; CI fails while the
+copies differ.
 
 Both directories list the **hosted** connector at `https://www.vereel.com/api/mcp`, not
 the npm package in this repository's root. The npm package stays as it is, for people who
