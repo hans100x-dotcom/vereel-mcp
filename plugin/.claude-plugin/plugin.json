@@ -1,10 +1,10 @@
 {
   "name": "vereel",
-  "displayName": "Vereel",
-  "version": "0.2.0",
+  "displayName": "Vereel Influencer Campaigns",
+  "version": "0.2.1",
   "description": "Add influencer-marketing campaigns to Vereel and search the campaigns brands have already published, in plain language. The brand reviews and publishes every campaign itself in Vereel.",
   "author": {
-    "name": "Vereel",
+    "name": "Vereel.com",
     "url": "https://www.vereel.com"
   },
   "homepage": "https://www.vereel.com/en/api",
