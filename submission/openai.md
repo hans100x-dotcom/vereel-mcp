@@ -56,13 +56,13 @@ change as the endpoint, never before.
 
 ## The package
 
-The ZIP is the [`plugin/`](../plugin/) folder. Its OpenAI-facing files:
+The ZIP is the [`plugin-openai/`](../plugin-openai/) folder. Its files:
 
 | File | What it is |
 |---|---|
 | `plugin.json` | The portable manifest, with the listing under `extensions.com.openai.interface` |
 | `mcp.json` | The remote server, with auth under `extensions.com.openai.auth` |
-| `skills/<name>/SKILL.md` | Six skills, shared with the Claude plugin |
+| `skills/<name>/SKILL.md` | Six skills, copied from the Claude plugin in `plugin/` |
 | `assets/icon.png` | 512×512 PNG, 25 KB — square and well over the 48×48 minimum |
 
 `mcp.json` declares one server:
@@ -100,10 +100,10 @@ submission, and none of them is here: `hooks/hooks.json`, `settings.json`, `CLAU
 `bin/`, and `.claude-plugin/marketplace.json`. There are no `commands/` or `agents/` to
 convert — everything is already a skill.
 
-`.claude-plugin/plugin.json` and `.mcp.json` stay in the folder for Anthropic. On a direct
-Claude-archive upload OpenAI's portal converts `.claude-plugin/plugin.json` into
-`.codex-plugin/plugin.json` and fills in interface defaults; read the generated file
-afterwards rather than trusting it.
+`.claude-plugin/plugin.json` and `.mcp.json` are not in this folder: they stay in
+`plugin/`, the Claude plugin. On a direct Claude-archive upload OpenAI's portal converts
+`.claude-plugin/plugin.json` into `.codex-plugin/plugin.json` and fills in interface
+defaults; read the generated file afterwards rather than trusting it.
 
 The skills avoid naming any one assistant, as OpenAI asks, and none of them tells the
 model to create a Claude artifact.
