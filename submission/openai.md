@@ -75,6 +75,8 @@ The ZIP is the [`plugin-openai/`](../plugin-openai/) folder. Its files:
     "com.openai": {
       "auth": {
         "type": "oauth",
+        "authorizationUrl": "https://www.vereel.com/api/oauth/authorize",
+        "tokenUrl": "https://www.vereel.com/api/oauth/token",
         "client": { "mode": "dcr" },
         "defaultScopes": ["offers:read", "offers:write"]
       }
@@ -86,7 +88,9 @@ The ZIP is the [`plugin-openai/`](../plugin-openai/) folder. Its files:
 `dcr` is right because Vereel advertises a `registration_endpoint`; `cimd` would also
 work, since `client_id_metadata_document_supported` is `true`. No client secret goes in
 the package, and the manifest does not accept one. `authorizationUrl` and `tokenUrl` are
-left out on purpose: discovery supplies them.
+declared because the portal asks for both, even though discovery would supply them; they
+must match `authorization_endpoint` and `token_endpoint` in
+`/.well-known/oauth-authorization-server`.
 
 **`defaultScopes` will have to grow** to include `openid` and `email` once blocker 1 is
 done. It is left honest for now rather than claiming scopes the server refuses.
