@@ -77,7 +77,8 @@ See [`openai.md`](openai.md).
 6. A **reviewer test account**: a seeded brand account that is not a real customer's, and
    that signs in with a password — OpenAI's reviewers cannot use multi-factor approval,
    email or SMS codes, or magic links.
-7. The **slug** for the Anthropic listing, which is permanent once published. `vereel` is
+7. The **slug** for the Anthropic listing, which is permanent once published.
+   `vereel-influencer-campaigns` is
    proposed.
 
 ## The stale claim that is left, and where it lives

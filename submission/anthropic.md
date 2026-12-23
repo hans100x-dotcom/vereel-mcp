@@ -101,7 +101,7 @@ is not public. Marketing, sales, or productivity are the likely fits.
 | Privacy policy URL | `https://www.vereel.com/en/privacy` |
 | Support contact | `https://www.vereel.com/en/contact` |
 | Icon | [`../plugin/assets/icon.png`](../plugin/assets/icon.png) — 512×512 PNG, 25 KB |
-| URL slug | `vereel` — **permanent once published** |
+| URL slug | `vereel-influencer-campaigns` — **permanent once published** |
 
 ### Step 4 — Use cases
 
@@ -237,24 +237,25 @@ Nothing blocks the submission. Two findings:
 change `name`, `displayName` or `author.name` so the name "no longer resembles the other
 name", or leave it for the reviewer to decide.
 
-**Leave it. Do not change the name.** `vereel` is the company's own product name; the
-domain, the `author.url`, the `repository` and the hosted server all carry it. Anthropic's
-checklist classes this family of findings — **Name matches a known brand**, **Name may be
-confused with an existing listing**, **Publisher name may be confused with another** — as
-*held for a reviewer*, which is explicitly not a rejection: a person reads the version
-before it goes live. Changing the name to dodge the hold would trade a correct name for a
-wrong one, and `name` is permanent once the plugin is published: every existing install is
-recorded under it, so a later rename loses them.
+**Superseded on 2026-12-23: the plugin is renamed.** Leaving the name was the first
+answer, but on 2026-12-15 the automatic check refused 0.2.2: `vereel` and the author
+`Vereel.com` were both matched to the brand Vercel. The display name "Vereel Influencer
+Campaigns" was no longer flagged in that check, so 0.3.0 uses it throughout:
 
-What was done instead is to make the reviewer's decision quick: the plugin's `README.md`
-now carries a **Who publishes this** section stating that Vereel runs vereel.com and the
-hosted server, that the repository belongs to it, and that the plugin is not affiliated
-with or a fork of any similarly named project. The README is what the reviewer reads, and
-the directory shows it as the listing's description.
+| Field | Value |
+|---|---|
+| `name` | `vereel-influencer-campaigns` |
+| `displayName` | `Vereel Influencer Campaigns` |
+| `author.name` | `Vereel Influencer Campaigns` |
 
-One thing to know before publishing: if the name ever does have to change, and the plugin
-is live while the organization is not Verified, email `directory@anthropic.com` first
-rather than pushing the change.
+The new name is not guaranteed to pass, because it still contains "vereel". The product,
+the domain and the MCP server stay Vereel. The plugin has never been live, so the portal
+asks for the submission to be withdrawn and submitted again under the new name, which
+closes any open appeal. `name` is permanent in practice once the plugin is published:
+installs are recorded under it.
+
+The plugin's `README.md` keeps its **Who publishes this** section, which states that the
+plugin is first-party and not affiliated with any similarly named company.
 
 **2. Unrecognized manifest fields.** The report asked us to check each unexpected field's
 spelling against the plugins reference, remove it, or keep it if the directory alone reads

@@ -1,4 +1,4 @@
-# Vereel
+# Vereel Influencer Campaigns
 
 Add influencer-marketing campaigns to [Vereel](https://www.vereel.com) by describing them
 in plain language, and search the campaigns brands have already published.
@@ -118,7 +118,7 @@ with an API token, instead of this hosted connection. See the repository root an
 
 Vereel, the company that runs [vereel.com](https://www.vereel.com) and the hosted MCP
 server at `https://www.vereel.com/api/mcp`. This is a first-party plugin for that
-company's own product: `vereel` is its product name, the repository belongs to it, and
+company's own product: Vereel is its product name, the repository belongs to it, and
 the plugin is not affiliated with, endorsed by, or a fork of any other project or company
 whose name reads similarly.
 
